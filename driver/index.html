@@ -583,7 +583,7 @@ html[data-skin="lav"] .wa-go{background:linear-gradient(145deg,#B48CFF,#6A3FE0);
 html[data-skin="lav"] .cb.off .wa-lc{background:rgba(123,92,224,.12)}
 #gcMen button:active{background:rgba(123,92,224,.15)}
 </style>
-<script>(function(){try{var B="1797131699";fetch("v.txt?cb="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():null}).then(function(t){if(t){t=(t||"").trim();if(t&&t!==B&&location.search.indexOf("v="+t)<0){location.replace(location.pathname+"?v="+t)}}}).catch(function(){})}catch(e){}})();</script>
+<script>(function(){try{var B="1797132971";fetch("v.txt?cb="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():null}).then(function(t){if(t){t=(t||"").trim();if(t&&t!==B&&location.search.indexOf("v="+t)<0){location.replace(location.pathname+"?v="+t)}}}).catch(function(){})}catch(e){}})();</script>
 </head><body>
 <div id="root"></div>
 <script>
@@ -764,7 +764,7 @@ async function tryLogin(){
       S.token = r.token; store.set("asb-token", r.token, S.remember); store.set("asb-rid", rid); store.set("asb-remember", S.remember ? "1" : "0");
       S.view = "app"; S.tab = "home"; render(); await refresh(true); return;
     }
-    S.err = r.error === "pending" ? t("su_pending") : r.error === "locked" ? t("locked", { n: r.minutes || 15 }) : r.error === "wrong" ? (r.left > 0 ? t("wrong", { n: r.left }) : t("wrong0")) : t("wrong0");
+    S.err = r.error === "pending" ? t("su_pending") : r.error === "deactivated" ? t("deactivated") : r.error === "locked" ? t("locked", { n: r.minutes || 15 }) : r.error === "wrong" ? (r.left > 0 ? t("wrong", { n: r.left }) : t("wrong0")) : t("wrong0");
     render(); $("#dots")?.classList.add("shake");
   } catch { S.busy = false; S.pin = ""; S.err = t("offline"); render(); }
 }
