@@ -583,7 +583,7 @@ html[data-skin="lav"] .wa-go{background:linear-gradient(145deg,#B48CFF,#6A3FE0);
 html[data-skin="lav"] .cb.off .wa-lc{background:rgba(123,92,224,.12)}
 #gcMen button:active{background:rgba(123,92,224,.15)}
 </style>
-<script>(function(){try{var B="1797272419";fetch("v.txt?cb="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():null}).then(function(t){if(t){t=(t||"").trim();if(t&&t!==B&&location.search.indexOf("v="+t)<0){location.replace(location.pathname+"?v="+t)}}}).catch(function(){})}catch(e){}})();</script>
+<script>(function(){try{var B="1797272730";fetch("v.txt?cb="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():null}).then(function(t){if(t){t=(t||"").trim();if(t&&t!==B&&location.search.indexOf("v="+t)<0){location.replace(location.pathname+"?v="+t)}}}).catch(function(){})}catch(e){}})();</script>
 </head><body>
 <div id="root"></div>
 <script>
@@ -2335,7 +2335,7 @@ function vProfile(m){
     ${row(t("card"), p.card ? `<span class="num">${/^\d{4}$/.test(p.card) ? "•••• " : ""}${esc(p.card)}</span>` : "—")}
     ${p.card && (+p.monthlyLimit || +p.dailyLimit) ? row(t("dlimit"), fmt0(p.dailyLimit) + " " + t("sar")) + row(t("mlimit"), fmt0(p.monthlyLimit) + " " + t("sar")) : ""}
     ${p.platform ? row(t("platform"), esc(p.platform)) : ""}</div></section>
-  ${floatCard()}${vehCard()}
+  ${floatCard()}
   <section class="card"><h3>🏦 ${t("bank_t")}</h3>${p.iban ? `<div class="list">${row(t("bank_name"), esc(p.bankName || "—"))}${row(t("iban"), `<span class="num" style="font-size:14px">${esc(ibanFmt(p.iban))}</span>`)}${p.accountName ? row(t("acc_name"), esc(p.accountName)) : ""}</div>` : `<div class="muted">${t("bank_none")}</div>`}</section>
   <button class="btn gold" data-sub="editp" style="width:100%">✏️ ${t("ep_edit")}</button>
   <section class="card"><h3>${t("language")}</h3><div class="seg" style="grid-template-columns:repeat(3,1fr)">${[["en","English"],["bn","বাংলা"],["ar","العربية"]].map(([k,l]) => `<button data-lang="${k}" aria-pressed="${k===lang}">${l}</button>`).join("")}</div></section>
